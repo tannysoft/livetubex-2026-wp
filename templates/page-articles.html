@@ -1,0 +1,54 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"site-main"} -->
+<main class="wp-block-group site-main">
+
+<div class="page-header">
+	<div class="inner">
+		<!-- wp:paragraph {"className":"eyebrow"} -->
+		<p class="eyebrow">Articles</p>
+		<!-- /wp:paragraph -->
+		<!-- wp:heading {"level":1} -->
+		<h1 class="wp-block-heading">บทความและความรู้</h1>
+		<!-- /wp:heading -->
+		<!-- wp:paragraph -->
+		<p>ความรู้ เคล็ดลับ และเบื้องหลังจากทีม LiveTubeX สำหรับคนที่สนใจเรื่อง Broadcast และการถ่ายทอดสด</p>
+		<!-- /wp:paragraph -->
+	</div>
+</div>
+
+<div class="container-7xl" style="padding-bottom:5rem;">
+	<!-- wp:query {"queryId":2,"query":{"perPage":"12","pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false}} -->
+	<div class="wp-block-query">
+		<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+		<!-- wp:group {"className":"card","layout":{"type":"default"}} -->
+		<div class="wp-block-group card">
+			<!-- wp:post-featured-image {"isLink":true,"style":{"border":{"radius":"0"}}} /-->
+			<div style="padding:1.5rem;">
+				<!-- wp:post-date {"style":{"typography":{"fontSize":"0.75rem","fontWeight":"300"},"color":{"text":"#a8a29e"}}} /-->
+				<!-- wp:post-title {"isLink":true,"level":3,"style":{"typography":{"fontSize":"1.125rem","letterSpacing":"-0.02em","lineHeight":"1.4"}}} /-->
+				<!-- wp:post-excerpt {"moreText":"อ่านต่อ →","style":{"typography":{"fontSize":"0.875rem","fontWeight":"300","lineHeight":"1.6"},"color":{"text":"#78716c"}}} /-->
+			</div>
+		</div>
+		<!-- /wp:group -->
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"3rem"}}}} -->
+		<!-- wp:query-pagination-previous /-->
+		<!-- wp:query-pagination-numbers /-->
+		<!-- wp:query-pagination-next /-->
+		<!-- /wp:query-pagination -->
+
+		<!-- wp:query-no-results -->
+		<!-- wp:paragraph -->
+		<p style="text-align:center;color:#78716c;font-weight:300;padding:3rem 0;">ยังไม่มีบทความ — เร็วๆ นี้!</p>
+		<!-- /wp:paragraph -->
+		<!-- /wp:query-no-results -->
+	</div>
+	<!-- /wp:query -->
+</div>
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

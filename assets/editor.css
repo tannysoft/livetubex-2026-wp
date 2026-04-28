@@ -1,0 +1,5 @@
+/* Editor-only tweaks so block previews look closer to the front end. */
+.editor-styles-wrapper {
+  background: #faf8f4;
+}
+.editor-styles-wrapper .site-header { position: relative; }
